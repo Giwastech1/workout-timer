@@ -75,7 +75,7 @@ const Calculator = memo(function Calculator({ workouts, allowSound }) {
         <button onClick={() => { }}>+</button>
       </section>
     </>
-  );
+  )
 })
 
 export default Calculator;
